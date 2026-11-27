@@ -1,3 +1,3 @@
-# DigitalTwin
+# HealthTwin
 
 Hackathon Project
